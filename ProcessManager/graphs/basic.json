@@ -1,0 +1,19 @@
+{
+    "nodes": {
+        "blender": {},
+        "midi player": {},
+        "midi controller": {}
+    },
+    "edges": [
+        {
+            "source": "midi controller",
+            "sink": "blender",
+            "address": "MIDI_raw"
+        },
+        {
+            "source": "midi controller",
+            "sink": "midi player",
+            "address": "MIDI_raw"
+        }
+    ]
+}

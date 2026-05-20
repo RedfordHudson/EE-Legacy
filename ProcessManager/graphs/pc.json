@@ -1,0 +1,42 @@
+{
+    "nodes": {
+        "relay node": {},
+        "blender": {},
+        "reaper": {},
+        "reaper osc converter": {},
+        "reaper midi relay": {},
+        "midi controller": {}
+    },
+    "edges": [
+        {
+            "source": "relay node",
+            "sink": "blender",
+            "address": "GFX"
+        },
+        {
+            "source": "relay node",
+            "sink": "reaper osc converter",
+            "address": "SFX"
+        },
+        {
+            "source": "reaper osc converter",
+            "sink": "reaper",
+            "address": null
+        },
+        {
+            "source": "relay node",
+            "sink": "reaper midi relay",
+            "address": "MIDI"
+        },
+        {
+            "source": "reaper midi relay",
+            "sink": "reaper",
+            "address": null
+        },
+        {
+            "source": "midi controller",
+            "sink": "relay node",
+            "address": "sensor"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+== [ RACE CONDITIONS ] ==
+
+Error   : EXCEPTION_ACCESS_VIOLATION
+Address : 0x00007FF7C25FC828
+Module  : blender.exe
+Thread  : 00003550
+Writing: C:\soft\midi_visualizer.crash.txt
+
+
+
+== [ UNKNOWN ] ==
+
+Error   : UNKNOWN EXCEPTION
+Address : 0x00007FFFB982A80A
+Module  : KERNELBASE.dll
+Thread  : 000051e0
+Writing: C:\soft\midi_visualizer.crash.txt

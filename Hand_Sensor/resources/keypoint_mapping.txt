@@ -1,0 +1,19 @@
+https://github.com/qualcomm/ai-hub-models/blob/main/qai_hub_models/models/mediapipe_hand/model.py
+
+https://github.com/metalwhale/hand_tracking/blob/b2a650d61b4ab917a2367a05b85765b81c0564f2/run.py
+       8   12  16  20
+       |   |   |   |
+       7   11  15  19
+   4   |   |   |   |
+   |   6   10  14  18
+   3   |   |   |   |
+   |   5---9---13--17
+   2    \         /
+    \    \       /
+     1    \     /
+      \    \   /
+       ------0-
+
+mediapipe_hand -> keypoints
+mediapipe_hand_gesture -> gesture
+    - redundant
